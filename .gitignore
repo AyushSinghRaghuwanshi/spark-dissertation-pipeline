@@ -1,0 +1,35 @@
+# Dataset / raw data
+data/
+raw_data/
+datasets/
+SPARK/
+*.zip
+*.parquet
+*.csv
+*.csv.gz
+
+# Generated outputs / models
+outputs/
+models/
+reports/
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
